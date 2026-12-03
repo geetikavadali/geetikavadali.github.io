@@ -23,6 +23,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime
 from urllib.parse import quote, urlparse
 
@@ -33,7 +34,7 @@ from markdownify import markdownify as md
 
 PUBLICATION = "geetening.substack.com"
 FEED_URL = f"https://{PUBLICATION}/feed"
-ARCHIVE_URL = f"https://{PUBLICATION}/api/v1/archive?sort=new&limit=50"
+ARCHIVE_URL = f"https://{PUBLICATION}/api/v1/archive?sort=new&limit=25"  # API rejects limit > 25
 POSTS_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "_posts"
 )
@@ -81,6 +82,8 @@ def fetch(url: str) -> requests.Response:
 def fetch_archive() -> dict:
     try:
         posts = fetch(ARCHIVE_URL).json()
+        if isinstance(posts, dict):  # newer API wraps results: {"posts": [...], "nextCursor": ...}
+            posts = posts.get("posts", [])
         return {p["slug"]: p for p in posts if p.get("slug")}
     except Exception as exc:  # noqa: BLE001 - archive is only an enhancement
         print(f"  ! could not fetch archive API ({exc}); continuing without cover images")
@@ -379,10 +382,40 @@ def write_post(entry, archive: dict, dry_run: bool):
     print(f"wrote {fname}")
 
 
+def fetch_feed(attempts: int = 4):
+    """Fetch and parse the RSS feed, retrying transient failures.
+
+    feedparser.parse(url) swallows HTTP errors and returns an empty feed, so
+    fetch with requests (browser headers, real status codes) and hand the
+    body to feedparser. Returns None if every attempt fails.
+    """
+    for attempt in range(1, attempts + 1):
+        try:
+            response = requests.get(FEED_URL, headers=HEADERS, timeout=30)
+            if response.ok:
+                feed = feedparser.parse(response.content)
+                if feed.entries:
+                    return feed
+                problem = (
+                    f"HTTP {response.status_code}, "
+                    f"content-type {response.headers.get('content-type')!r}, "
+                    f"0 entries (bozo: {feed.get('bozo_exception')!r}); "
+                    f"body starts: {response.text[:200]!r}"
+                )
+            else:
+                problem = f"HTTP {response.status_code}: {response.text[:200]!r}"
+        except requests.RequestException as exc:
+            problem = f"request failed: {exc}"
+        print(f"  ! feed attempt {attempt}/{attempts}: {problem}")
+        if attempt < attempts:
+            time.sleep(15 * attempt)
+    return None
+
+
 def main() -> int:
     dry_run = "--dry-run" in sys.argv
-    feed = feedparser.parse(FEED_URL)
-    if not feed.entries:
+    feed = fetch_feed()
+    if feed is None:
         print("no entries in feed; aborting")
         return 1
     archive = fetch_archive()
