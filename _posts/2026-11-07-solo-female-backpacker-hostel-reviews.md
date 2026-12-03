@@ -3,6 +3,7 @@ layout: post
 title: "solo female backpacker hostel reviews"
 date: 2026-11-07 19:03:38
 description: "from my year in europe, 2025-26 ~"
+thumbnail: "https://substackcdn.com/image/fetch/w_480,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4591ed48-9f5c-4afe-a60d-2a5a0844a16e_3264x1836.jpeg"
 tags:
   - substack
 ---
@@ -29,16 +30,12 @@ Okay so let’s begin
 
 - Yasi Hostel, Lyon - 1N, 26eur
 
-<figure class="substack-figure substack-portrait">
-  <img src="https://substackcdn.com/image/fetch/$s_!5Phr!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b3db619-31fb-4258-8680-45702aedc0a4_3000x4000.jpeg" width="474" height="632" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!E0ln!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dc6e4a3-e53c-4438-a056-789aa9607116_3264x2448.jpeg" width="474" height="356" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure substack-portrait">
-  <img src="https://substackcdn.com/image/fetch/$s_!4l-p!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc44b5ff0-bf30-41bb-9702-c57ce011407c_1080x1440.jpeg" width="474" height="632" loading="lazy" data-zoomable />
+<figure class="substack-gallery">
+  <div class="substack-gallery-row">
+    <img src="https://substackcdn.com/image/fetch/$s_!5Phr!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b3db619-31fb-4258-8680-45702aedc0a4_3000x4000.jpeg" width="474" height="632" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!E0ln!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dc6e4a3-e53c-4438-a056-789aa9607116_3264x2448.jpeg" width="474" height="356" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!4l-p!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc44b5ff0-bf30-41bb-9702-c57ce011407c_1080x1440.jpeg" width="474" height="632" loading="lazy" data-zoomable />
+  </div>
 </figure>
 
   - Very very close to the major gare, Lyon Part-Dieu, but on the opposite side of the central town. So the hostel itself was pretty far from the centre. Although I’d say it was in a pretty alright part of town, with the exception that gares tend to attract sketchy people. There was also a very big mall right next to the gare, and hence close to the hostel, that had Uniqlo, Muji and Chipotle (what more does one need). By bus line C16, Sacré-Coeur is right outside the hostel so accessibility wise, it’s nicely placed.
@@ -54,16 +51,12 @@ Okay so let’s begin
   Total for Yasi Hostel: **66 / 100**, sounds about right
 - Auberge de Jeunesse HI Chamonix, Chamonix - 2N, 43.40eur / night
 
-<figure class="substack-figure substack-portrait">
-  <img src="https://substackcdn.com/image/fetch/$s_!1E1b!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbb72d78-a81e-41b7-9bfb-f2633edb74df_2448x3264.jpeg" width="474" height="632" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure substack-portrait">
-  <img src="https://substackcdn.com/image/fetch/$s_!00Bs!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62e76e04-e4bc-4e38-a15c-63351fd95825_3000x4000.jpeg" width="474" height="632" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!HAs9!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd02e2357-ece8-4394-84c0-982de97053d0_1599x899.jpeg" width="474" height="266" loading="lazy" data-zoomable />
+<figure class="substack-gallery">
+  <div class="substack-gallery-row">
+    <img src="https://substackcdn.com/image/fetch/$s_!1E1b!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbb72d78-a81e-41b7-9bfb-f2633edb74df_2448x3264.jpeg" width="474" height="632" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!00Bs!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62e76e04-e4bc-4e38-a15c-63351fd95825_3000x4000.jpeg" width="474" height="632" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!HAs9!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd02e2357-ece8-4394-84c0-982de97053d0_1599x899.jpeg" width="474" height="266" loading="lazy" data-zoomable />
+  </div>
 </figure>
 
   - Location wise, any place with a view of snow-capped mountains is a great location. Although it did require the use of bus once or twice (especially because I had already walked too much to make the walk back to hostel), the hostel gave me a complimentary hotel pass that allows unlimited bus travel. So, geography - 18 / 20
@@ -79,12 +72,11 @@ Okay so let’s begin
 
 - Safestay, Grand Place, Brussels - 2N, 42.07EUR average per night
 
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!_S49!,w_720,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f6e2354-428e-4740-89ee-69eaad0d8772_3307x2427.jpeg" width="720" height="528" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!YCiA!,w_720,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4997c669-3f70-4b5c-a2be-6357cb8692cc_900x500.jpeg" width="720" height="400" loading="lazy" data-zoomable />
+<figure class="substack-gallery">
+  <div class="substack-gallery-row">
+    <img src="https://substackcdn.com/image/fetch/$s_!_S49!,w_720,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f6e2354-428e-4740-89ee-69eaad0d8772_3307x2427.jpeg" width="720" height="528" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!YCiA!,w_720,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4997c669-3f70-4b5c-a2be-6357cb8692cc_900x500.jpeg" width="720" height="400" loading="lazy" data-zoomable />
+  </div>
 </figure>
 
   I checked my gallery and had no pictures specifically of the hostel, except a random mirror selfie that you genuinely don’t need. So here are pictures from the internet and that I think match my memory of the hostel.
@@ -101,16 +93,12 @@ Okay so let’s begin
 
 - Antares Hostel, Nice - 4N 32.5EUR average per night
 
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!0GOJ!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80c99c12-b70c-4ce6-b6f8-55cb7e7c16ae_600x337.jpeg" width="474" height="266" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!SCuj!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9401af12-5e40-425a-a973-1ead2db45d66_900x500.jpeg" width="474" height="263" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure substack-portrait">
-  <img src="https://substackcdn.com/image/fetch/$s_!WF6F!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f07b606-0950-4172-b0af-e141a78280a8_3000x4000.jpeg" width="474" height="632" loading="lazy" data-zoomable />
+<figure class="substack-gallery">
+  <div class="substack-gallery-row">
+    <img src="https://substackcdn.com/image/fetch/$s_!0GOJ!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80c99c12-b70c-4ce6-b6f8-55cb7e7c16ae_600x337.jpeg" width="474" height="266" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!SCuj!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9401af12-5e40-425a-a973-1ead2db45d66_900x500.jpeg" width="474" height="263" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!WF6F!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f07b606-0950-4172-b0af-e141a78280a8_3000x4000.jpeg" width="474" height="632" loading="lazy" data-zoomable />
+  </div>
 </figure>
 
   - Location: It is right in front of the train station, which is very nice for as soon as you arrive and just before you plan to leave. However, it is not extremely near the sea, which would have obviously made it more expensive. If that is something you value much more than logistical peace and earn enough to splurge on nicer places, you may not specifically like this one. EVEN IF THERE IS A UNIQLO AGAIN IN FRONT OF IT. For me, this was one of my favourite hostels, I stayed there for 4 whole nights and do not regret.
@@ -127,16 +115,12 @@ Okay so let’s begin
 
 - The People Marseille: 1N 40.69eur
 
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!mP_j!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ba318a9-6931-4efe-9916-dcbc3fd62302_1024x683.jpeg" width="474" height="316" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!OPpB!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf4a115b-2990-48a1-b3af-215fe7b44f93_550x367.jpeg" width="474" height="316" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!nu-w!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98d42777-46eb-4567-8172-6c4a9e7213fe_3264x1836.jpeg" width="474" height="267" loading="lazy" data-zoomable />
+<figure class="substack-gallery">
+  <div class="substack-gallery-row">
+    <img src="https://substackcdn.com/image/fetch/$s_!mP_j!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ba318a9-6931-4efe-9916-dcbc3fd62302_1024x683.jpeg" width="474" height="316" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!OPpB!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf4a115b-2990-48a1-b3af-215fe7b44f93_550x367.jpeg" width="474" height="316" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!nu-w!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98d42777-46eb-4567-8172-6c4a9e7213fe_3264x1836.jpeg" width="474" height="267" loading="lazy" data-zoomable />
+  </div>
 </figure>
 
   - Location was alright, it was very near the Old Port and the neighbourhood seemed interesting and youthful, atleast in one direction. Wasn’t very near the train station that took me from Nice to Marseille, but was relatively close to Marseille Saint-Charles that I was supposed to take at 10am the next day. After 5 days of exhausting travel, I was pretty happy to find an Indian restaurant right infront of the hostel, and had gotten a pretty nice biryani from there that night. It was fairly accessible by public transport (trams and buses), so I was content.
@@ -152,16 +136,12 @@ Okay so let’s begin
 
 - St. Christophers, Canal: 3N, at 67.17eur per night
 
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!uc-g!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67adea0d-83c9-4269-b5eb-a512d78b5824_1367x912.jpeg" width="474" height="316" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!E7w3!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F06549780-5215-4307-abf5-37715fd544ec_3264x1836.jpeg" width="474" height="267" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!Lakq!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff24d06f4-a85c-4859-a9d7-c6f711127f75_1024x683.jpeg" width="474" height="316" loading="lazy" data-zoomable />
+<figure class="substack-gallery">
+  <div class="substack-gallery-row">
+    <img src="https://substackcdn.com/image/fetch/$s_!uc-g!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67adea0d-83c9-4269-b5eb-a512d78b5824_1367x912.jpeg" width="474" height="316" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!E7w3!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F06549780-5215-4307-abf5-37715fd544ec_3264x1836.jpeg" width="474" height="267" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!Lakq!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff24d06f4-a85c-4859-a9d7-c6f711127f75_1024x683.jpeg" width="474" height="316" loading="lazy" data-zoomable />
+  </div>
 </figure>
 
   - Location is decent, it is inside Paris in the 19th arr. but to go to the center, you have to take the metro anyway. And the metro station Crimée (M7) is just a 5min walk away. It’s right beside the Canal which looks like it might smell, but somehow it doesn’t. The streets did get very very noisy at nights due to the World Cup, and since I was in a room right next to the street on first floor, it was crazy how I got any sleep. : 16 / 20
@@ -174,16 +154,12 @@ Okay so let’s begin
 
 - St. Christophers, Gare du Nord, Paris: 1N at 36.71eur
 
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!GtWp!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00e466ae-3349-45ae-ad2d-9803dbae1b67_576x322.webp" width="474" height="265" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!INSM!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbdf3443b-6940-469b-b349-e4b77d118466_678x452.jpeg" width="474" height="316" loading="lazy" data-zoomable />
-</figure>
-
-<figure class="substack-figure">
-  <img src="https://substackcdn.com/image/fetch/$s_!neCj!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd211e67e-a5bc-4c9c-97a3-e5f417c087a5_4000x2250.jpeg" width="474" height="267" loading="lazy" data-zoomable />
+<figure class="substack-gallery">
+  <div class="substack-gallery-row">
+    <img src="https://substackcdn.com/image/fetch/$s_!GtWp!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00e466ae-3349-45ae-ad2d-9803dbae1b67_576x322.webp" width="474" height="265" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!INSM!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbdf3443b-6940-469b-b349-e4b77d118466_678x452.jpeg" width="474" height="316" loading="lazy" data-zoomable />
+    <img src="https://substackcdn.com/image/fetch/$s_!neCj!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd211e67e-a5bc-4c9c-97a3-e5f417c087a5_4000x2250.jpeg" width="474" height="267" loading="lazy" data-zoomable />
+  </div>
 </figure>
 
   - I only chose this hostel for its location since I had a 4am train (the twilight captured in the third pic above) to catch from Gare du Nord. By itself, it’s not the most popular place to stay at unless you really need to be close to Gare du Nord or Gare de l’Est. But I had 50kgs on me, most hefty suitcases, and I just needed to be as close as I could be, even if it meant I would get mogged and lose everything lol. : 19 / 20

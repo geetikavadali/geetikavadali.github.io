@@ -202,6 +202,20 @@ def collect_figures(soup: BeautifulSoup) -> list[dict]:
         else:
             div.decompose()
 
+    # Rendered galleries: <figure data-component-name="ImageGallery">. These
+    # often have no figcaption, so the caption pass below would miss them and
+    # each image would be emitted as its own standalone figure.
+    for el in soup.select('figure[data-component-name="ImageGallery"]'):
+        if id(el) in consumed or any(id(p) in consumed for p in el.parents):
+            continue
+        imgs = [image_dims(img) for img in el.find_all("img") if img.get("src")]
+        if not imgs:
+            el.decompose()
+            continue
+        cap_el = el.find("figcaption")
+        caption = cap_el.get_text(" ", strip=True) if cap_el else ""
+        consume(el, imgs, caption)
+
     # Rendered galleries/figures: any element with a direct figcaption child.
     for el in soup.find_all(lambda t: t.find("figcaption", recursive=False) is not None):
         if id(el) in consumed or any(id(p) in consumed for p in el.parents):
