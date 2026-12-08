@@ -26,14 +26,14 @@
   --bs-cloth-8: #3a3a3c;
 
   // ---- the case ---------------------------------------------------------
-  --bs-case: var(--global-card-bg-color, #fff);
-  --bs-back: color-mix(in srgb, var(--global-text-color) 5%, var(--global-bg-color));
-  --bs-wood: color-mix(in srgb, var(--global-text-color) 11%, var(--global-bg-color));
-  --bs-wood-lit: color-mix(in srgb, var(--global-text-color) 19%, var(--global-bg-color));
-  --bs-ink: var(--global-text-color);
-  --bs-faded: var(--global-text-color-light);
-  --bs-accent: var(--global-theme-color);
-  --bs-line: var(--global-divider-color, rgba(0, 0, 0, 0.1));
+  --bs-case: var(--surface, #fff);
+  --bs-back: color-mix(in srgb, var(--ink) 5%, var(--bg));
+  --bs-wood: color-mix(in srgb, var(--ink) 11%, var(--bg));
+  --bs-wood-lit: color-mix(in srgb, var(--ink) 19%, var(--bg));
+  --bs-ink: var(--ink);
+  --bs-faded: var(--muted);
+  --bs-accent: var(--accent);
+  --bs-line: var(--line, rgba(0, 0, 0, 0.1));
   --bs-spine-ink: rgba(255, 255, 255, 0.88);
   --bs-washed-ink: rgba(0, 0, 0, 0.55);
   --bs-shadow: rgba(0, 0, 0, 0.22);
@@ -426,7 +426,7 @@
 
     // still to be opened: the cloth has not been read in yet
     &.is-toread {
-      background: color-mix(in srgb, var(--cloth) 64%, var(--global-bg-color));
+      background: color-mix(in srgb, var(--cloth) 64%, var(--bg));
       color: var(--bs-washed-ink);
 
       .bs-head {
@@ -514,7 +514,7 @@
     }
 
     &::backdrop {
-      background: color-mix(in srgb, var(--global-bg-color) 58%, transparent);
+      background: color-mix(in srgb, var(--bg) 58%, transparent);
       backdrop-filter: blur(6px) saturate(0.92);
       -webkit-backdrop-filter: blur(6px) saturate(0.92);
       opacity: 0;

@@ -1,0 +1,65 @@
+---
+---
+{%- comment -%}
+  One publication, rendered by jekyll-scholar for every entry of _bibliography/papers.bib.
+  Fields read here besides the usual BibTeX ones: abbr (short venue label), preview (image in
+  assets/img/publication_preview/), selected, pdf, code, dimensions.
+{%- endcomment -%}
+{%- assign key = entry.key | slugify -%}
+{%- if entry.url -%}{%- assign main_link = entry.url -%}{%- elsif entry.doi -%}{%- capture main_link -%}https://doi.org/{{ entry.doi }}{%- endcapture -%}{%- else -%}{%- assign main_link = nil -%}{%- endif -%}
+<article class="pub" id="{{ key }}">
+  {%- if entry.preview -%}
+    {%- if entry.preview contains '://' -%}{%- assign preview_src = entry.preview -%}{%- else -%}{%- assign preview_src = entry.preview | prepend: '/assets/img/publication_preview/' | relative_url -%}{%- endif -%}
+    <img class="pub-thumb" src="{{ preview_src }}" alt="" loading="lazy">
+  {%- endif -%}
+  <div class="pub-body">
+    <p class="pub-venue-badge">
+      {%- if entry.abbr -%}{{ entry.abbr }}{%- elsif entry.journal -%}{{ entry.journal }}{%- else -%}{{ entry.booktitle }}{%- endif -%}
+      {%- if entry.year %} · {{ entry.year }}{%- endif -%}
+    </p>
+    <h3 class="pub-title">
+      {%- if main_link -%}<a href="{{ main_link }}">{{ entry.title }}</a>{%- else -%}{{ entry.title }}{%- endif -%}
+    </h3>
+    <p class="pub-authors">
+      {%- for author in entry.author_array -%}
+        {%- assign first_parts = author.first | replace: '-', ' -' | split: ' ' -%}
+        {%- capture initials -%}{%- for part in first_parts -%}{%- if part contains '.' -%}{{ part }}{%- else -%}{%- assign lead = part | slice: 0 -%}{%- if lead == '-' -%}-{{ part | slice: 1 }}.{%- else -%}{{ lead }}.{%- endif -%}{%- endif -%}{%- unless forloop.last -%} {% endunless -%}{%- endfor -%}{%- endcapture -%}
+        {%- assign initials = initials | replace: ' -', '-' -%}
+        {%- if site.scholar.last_name contains author.last -%}
+          <strong class="pub-self">{{ initials }} {{ author.last }}</strong>
+        {%- else -%}
+          {{ initials }} {{ author.last }}
+        {%- endif -%}
+        {%- unless forloop.last -%}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    <p class="pub-venue">
+      <em>{%- if entry.journal -%}{{ entry.journal }}{%- elsif entry.booktitle -%}{{ entry.booktitle }}{%- endif -%}</em>
+      {%- if entry.year -%}, {% if entry.month %}{{ entry.month | capitalize }} {% endif %}{{ entry.year }}{%- endif -%}
+    </p>
+    <div class="pub-links">
+      {%- if entry.abstract -%}
+        <button type="button" class="pill pill-solid" data-toggle="abs-{{ key }}" aria-expanded="false" aria-controls="abs-{{ key }}">Abstract</button>
+      {%- endif -%}
+      <button type="button" class="pill" data-toggle="bib-{{ key }}" aria-expanded="false" aria-controls="bib-{{ key }}">BibTeX</button>
+      {%- if entry.doi -%}<a class="pill" href="https://doi.org/{{ entry.doi }}">DOI</a>{%- endif -%}
+      {%- if entry.url and entry.doi == nil -%}<a class="pill" href="{{ entry.url }}">Paper</a>{%- endif -%}
+      {%- if entry.pdf -%}
+        {%- if entry.pdf contains '://' -%}<a class="pill" href="{{ entry.pdf }}">PDF</a>{%- else -%}<a class="pill" href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}">PDF</a>{%- endif -%}
+      {%- endif -%}
+      {%- if entry.code -%}<a class="pill" href="{{ entry.code }}">Code</a>{%- endif -%}
+      {%- if entry.dimensions and entry.doi -%}
+        <span class="__dimensions_badge_embed__" data-doi="{{ entry.doi }}" data-style="small_rectangle" data-legend="hover-right"></span>
+      {%- endif -%}
+    </div>
+    {%- if entry.abstract -%}
+      <div class="pub-extra" id="abs-{{ key }}" hidden>
+        <p>{{ entry.abstract }}</p>
+      </div>
+    {%- endif -%}
+    <div class="pub-extra" id="bib-{{ key }}" hidden>
+      <button type="button" class="copy-btn" data-copy="bibtex-{{ key }}">Copy</button>
+      <pre><code id="bibtex-{{ key }}">{{ entry.bibtex | hideCustomBibtex | strip | xml_escape }}</code></pre>
+    </div>
+  </div>
+</article>

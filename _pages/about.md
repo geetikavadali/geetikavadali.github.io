@@ -1,19 +1,18 @@
 ---
-layout: about
+layout: home
 title: about
 permalink: /
-subtitle:
+subtitle: MS Computer Science, Georgia Institute of Technology
+image: /assets/img/prof_pic_web.jpg
+image_alt: Geetika Vadali on the Georgia Tech campus in autumn
 
-profile:
-  align: right
-  image: prof_pic.webp
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <a href="mailto:geetika.vadali4@gmail.com">geetika.vadali4@gmail.com</a>
-
-news: true # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+# The short "Research interests" block under the bio
+interests_note: I work at the meeting point of how machines see and learn, and how brains do.
+interests:
+  - Computer Vision
+  - Deep Learning
+  - Reinforcement Learning
+  - Computational Neuroscience
 ---
 
 I am pursuing my Masters degree in Computer Science from **Georgia Institute of Technology**.
