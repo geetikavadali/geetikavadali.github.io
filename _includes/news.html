@@ -1,0 +1,10 @@
+{%- assign news = site.news | sort: 'date' | reverse -%}
+{%- if include.limit -%}{%- assign news_limit = include.limit -%}{%- else -%}{%- assign news_limit = news.size -%}{%- endif -%}
+<ul class="news-list">
+  {%- for item in news limit: news_limit -%}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
+      <span>{{ item.content | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+    </li>
+  {%- endfor -%}
+</ul>

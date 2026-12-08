@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{%- assign cv = site.data.cv -%}
+<article class="page cv">
+  <header class="page-header cv-header">
+    <div>
+      <h1>{{ page.title }}</h1>
+      {% if cv.interests %}<p class="page-description">Research interests: {{ cv.interests }}</p>{% endif %}
+    </div>
+    {% if site.cv_pdf %}<a class="pill-link pill-link-solid" href="{{ site.cv_pdf | relative_url }}">Download PDF</a>{% endif %}
+  </header>
+
+  {%- for section in cv.sections -%}
+    <section class="cv-section">
+      <h2 class="section-title">{{ section.title }}</h2>
+      {%- if section.items -%}
+        <dl class="cv-items">
+          {%- for item in section.items -%}
+            <dt>{{ item.label }}</dt><dd>{{ item.text }}</dd>
+          {%- endfor -%}
+        </dl>
+      {%- endif -%}
+      {%- for entry in section.entries -%}
+        <div class="cv-entry">
+          <div class="cv-entry-head">
+            <p class="cv-entry-title"><strong>{{ entry.title }}</strong>{% if entry.org %}<span class="cv-org">{{ entry.org }}</span>{% endif %}</p>
+            <p class="cv-entry-when">{{ entry.dates }}{% if entry.location %}<br>{{ entry.location }}{% endif %}</p>
+          </div>
+          {%- if entry.note -%}<p class="cv-note">{{ entry.note }}</p>{%- endif -%}
+          {%- if entry.bullets -%}
+            <ul>{%- for b in entry.bullets -%}<li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{%- endfor -%}</ul>
+          {%- endif -%}
+        </div>
+      {%- endfor -%}
+      {%- if forloop.index == 2 -%}
+        </section>
+        <section class="cv-section">
+          <h2 class="section-title">Publications</h2>
+          <div class="pub-list pub-list-compact">
+            {% bibliography --group_by none %}
+          </div>
+      {%- endif -%}
+    </section>
+  {%- endfor -%}
+</article>
