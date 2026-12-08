@@ -1,0 +1,69 @@
+---
+layout: default
+badges: true
+---
+<section class="intro">
+  <h1>{{ site.title }}</h1>
+  {% if page.subtitle %}<p class="intro-subtitle">{{ page.subtitle }}</p>{% endif %}
+  {% if page.image %}
+    <figure class="intro-photo">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}" width="675" height="880">
+      {% if site.email %}<figcaption><a href="mailto:{{ site.email }}">{{ site.email }}</a></figcaption>{% endif %}
+    </figure>
+  {% endif %}
+  <div class="intro-text">
+    <div class="prose">{{ content }}</div>
+    <ul class="social-links">
+      {%- for link in site.social -%}
+        {%- if link.url != blank -%}<li><a class="pill-link" href="{{ link.url }}">{{ link.title }}</a></li>{%- endif -%}
+      {%- endfor -%}
+      {%- if site.cv_pdf -%}<li><a class="pill-link" href="{{ site.cv_pdf | relative_url }}">CV (PDF)</a></li>{%- endif -%}
+    </ul>
+  </div>
+</section>
+
+{% if page.interests %}
+<section class="home-section interests">
+  <h2 class="section-title">Research interests</h2>
+  {% if page.interests_note %}<p>{{ page.interests_note }}</p>{% endif %}
+  <ul class="tag-list">
+    {%- for interest in page.interests -%}<li>{{ interest }}</li>{%- endfor -%}
+  </ul>
+</section>
+{% endif %}
+
+<section class="home-section">
+  <div class="section-head">
+    <h2 class="section-title">News</h2>
+    <a href="{{ '/news/' | relative_url }}">all news &rarr;</a>
+  </div>
+  {% include news.html limit=site.news_on_home %}
+</section>
+
+<section class="home-section">
+  <div class="section-head">
+    <h2 class="section-title">Selected publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">all publications &rarr;</a>
+  </div>
+  <div class="pub-list">
+    {% bibliography --group_by none --query @*[selected=true]* %}
+  </div>
+</section>
+
+{% assign recent = site.posts | slice: 0, 3 %}
+{% if recent.size > 0 %}
+<section class="home-section">
+  <div class="section-head">
+    <h2 class="section-title">Recent writing</h2>
+    <a href="{{ '/blog/' | relative_url }}">blog &rarr;</a>
+  </div>
+  <ul class="post-rows">
+    {%- for post in recent -%}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      </li>
+    {%- endfor -%}
+  </ul>
+</section>
+{% endif %}
