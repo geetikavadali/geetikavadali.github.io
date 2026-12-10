@@ -84,7 +84,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
 
 ::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
 
-.container { max-width: 780px; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+.container { max-width: 900px; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
 .container-wide { max-width: none; }
 
 .visually-hidden {
